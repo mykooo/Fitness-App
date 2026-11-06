@@ -1,5 +1,6 @@
 package org.indbaixcamp.fitness
 
+import org.indbaixcamp.fitness.tools.CalcularIMC
 import org.junit.Test
 
 import org.junit.Assert.*
@@ -9,12 +10,29 @@ import org.junit.Assert.*
  *
  * See [testing documentation](http://d.android.com/tools/testing).
  */
-import org.indbaixcamp.fitness.ui.screen.calcularEdat
 
 class ExampleUnitTest {
     @Test
-    fun addition_isCorrect() {
-        val edat = calcularEdat("16/10/1999")
-        assertTrue("Edat should be greater than 0, got $edat", edat > 0)
+    fun calcularIMCPesNormal() {
+        var pes = 75.0
+        var alcada = 175
+        var imc = CalcularIMC.calcularIMC(pes, alcada)
+        assertEquals(24.49, imc, 0.1)
+    }
+
+    @Test
+    fun calcularIMCPesInferiorCero() {
+        var pes = -1.0
+        var alcada = 175
+        var imc = CalcularIMC.calcularIMC(pes, alcada)
+        assertEquals(0.0, imc, 0.1)
+    }
+
+    @Test
+    fun calcularIMCAlcadaInferiorCero() {
+        var pes = 75.0
+        var alcada = -1
+        var imc = CalcularIMC.calcularIMC(pes, alcada)
+        assertEquals(0.0, imc, 0.1)
     }
 }
