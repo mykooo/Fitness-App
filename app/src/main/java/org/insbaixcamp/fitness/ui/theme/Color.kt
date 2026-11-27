@@ -1,4 +1,4 @@
-package org.indbaixcamp.fitness.ui.theme
+package org.insbaixcamp.fitness.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

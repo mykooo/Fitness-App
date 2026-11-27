@@ -1,6 +1,6 @@
-package org.indbaixcamp.fitness
+package org.insbaixcamp.fitness
 
-import org.indbaixcamp.fitness.tools.CalcularIMC
+import org.insbaixcamp.fitness.tools.CalcularIMC
 import org.junit.Test
 
 import org.junit.Assert.*

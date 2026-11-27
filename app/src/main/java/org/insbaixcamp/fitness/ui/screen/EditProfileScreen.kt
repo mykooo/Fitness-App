@@ -1,4 +1,4 @@
-package org.indbaixcamp.fitness.ui.screen
+package org.insbaixcamp.fitness.ui.screen
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -9,7 +9,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Button
-import androidx.compose.material3.DatePicker
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -22,7 +21,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
-import org.indbaixcamp.fitness.R
+import org.insbaixcamp.fitness.R
 import org.insbaixcamp.fitness.ui.component.CalendariPicker
 import org.insbaixcamp.fitness.ui.component.MenuDesplegable
 

@@ -1,4 +1,4 @@
-package org.indbaixcamp.fitness.ui.screen
+package org.insbaixcamp.fitness.ui.screen
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -22,7 +22,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import org.indbaixcamp.fitness.R
+import org.insbaixcamp.fitness.R
 import java.util.Calendar
 import java.util.TimeZone
 

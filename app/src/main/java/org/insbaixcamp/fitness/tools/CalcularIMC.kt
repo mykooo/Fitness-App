@@ -1,4 +1,4 @@
-package org.indbaixcamp.fitness.tools
+package org.insbaixcamp.fitness.tools
 
 import kotlin.math.round
 
