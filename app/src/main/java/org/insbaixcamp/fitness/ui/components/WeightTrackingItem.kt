@@ -10,6 +10,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 
 import org.insbaixcamp.fitness.model.WeightTracking
+import org.insbaixcamp.fitness.ui.component.formatDate
 import org.insbaixcamp.fitness.ui.theme.FitnessTheme
 
 @Composable

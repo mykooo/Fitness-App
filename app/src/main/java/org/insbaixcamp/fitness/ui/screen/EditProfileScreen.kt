@@ -35,8 +35,15 @@ fun EditProfileScreen(
     pes: Double,
     pesObjectiu: Double,
     objetiu: String,
-    nivellActivitat: String,
-    guardar: (String, String, Long, String, Int, Double, Double, String, String) -> Unit
+    onSave: (
+        nom: String,
+        email: String,
+        dataNaixement: Long,
+        genere: String,
+        pes: Double,
+        pesObjectiu: Double,
+        alcada: Int
+    ) -> Unit
 
 ) {
     var nomNou by remember { mutableStateOf(nom) }
@@ -47,7 +54,6 @@ fun EditProfileScreen(
     var pesNou by remember { mutableStateOf(pes) }
     var pesObjectiuNou: Double by remember { mutableStateOf(pesObjectiu) }
     var objectiuNou: String by remember { mutableStateOf(objetiu) }
-    var nivellActivitatNou: String by remember { mutableStateOf(nivellActivitat) }
 
 
     var opcionsGenere = listOf("Home", "Dona", "Helicoptero")
@@ -145,16 +151,14 @@ fun EditProfileScreen(
                 .fillMaxWidth()
                 .padding(8.dp),
             onClick = {
-                guardar(
+                onSave(
                     nomNou,
                     emailNou,
                     dataNaixementNou,
                     genereNou,
-                    alcadaNou,
                     pesNou,
                     pesObjectiuNou,
-                    objectiuNou,
-                    nivellActivitatNou
+                    alcadaNou
                 )
             }) {
             Text("Guardar dades")

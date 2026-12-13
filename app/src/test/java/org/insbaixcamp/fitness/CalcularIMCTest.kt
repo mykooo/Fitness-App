@@ -11,7 +11,7 @@ import org.junit.Assert.*
  * See [testing documentation](http://d.android.com/tools/testing).
  */
 
-class ExampleUnitTest {
+class CalcularIMCTest {
     @Test
     fun calcularIMCPesNormal() {
         var pes = 75.0

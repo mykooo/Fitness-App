@@ -1,11 +1,14 @@
 package org.insbaixcamp.fitness.ui.screen
 
+import android.util.Log
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
@@ -17,14 +20,19 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.tooling.preview.PreviewScreenSizes
 import androidx.compose.ui.unit.dp
 import org.insbaixcamp.fitness.model.WeightTracking
 import org.insbaixcamp.fitness.tools.CalcularIMC
+import org.insbaixcamp.fitness.ui.components.WeightTrackingItem
 import org.insbaixcamp.fitness.ui.theme.FitnessTheme
+
 @Composable
 fun WeightTrackingScreen(
     pesActual: Double,
@@ -152,7 +160,7 @@ fun WeightTrackingScreen(
 //@PreviewScreenSizes()
 @Composable
 fun WeightTrackingScreenPreview() {
-    FitnessTheme {
+    FitnessTheme() {
         WeightTrackingScreen(
             pesActual = 75.0,
             pesObjectiu = 70.0,

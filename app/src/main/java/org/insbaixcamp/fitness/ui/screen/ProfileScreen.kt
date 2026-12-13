@@ -35,8 +35,7 @@ fun ProfileScreen(
     alcada: Int,
     pes: Double,
     objetiu: String,
-    nivellActivitat: String,
-    editar: () -> Unit
+    onEditar:()->Unit
 ) {
     val edat = calcularEdat(dataNaixement)
 
@@ -142,23 +141,6 @@ fun ProfileScreen(
             Text(objetiu, Modifier.padding(8.dp))
         }
 
-        //Caixa de nivell d'activitat
-        Text(
-            "Nivell d'activitat",
-            fontSize = 20.sp,
-            fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(start = 16.dp, top = 16.dp, bottom = 8.dp)
-
-        )
-        Card(
-            Modifier
-                .fillMaxWidth()
-                .padding(horizontal = 16.dp),
-            shape = RoundedCornerShape(16.dp),
-        ) {
-            Text(nivellActivitat, Modifier.padding(8.dp))
-        }
-
     }
 
     Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.End) {
@@ -168,7 +150,7 @@ fun ProfileScreen(
             alignment = Alignment.TopEnd,
             modifier = Modifier
                 .size(64.dp)
-                .clickable { editar() }
+                .clickable { onEditar() }
         )
     }
 }
